@@ -1,7 +1,7 @@
 import { Row, Col, Typography, Button } from "antd";
 import { ArrowRightOutlined } from "@ant-design/icons";
 import { motion } from "framer-motion";
-import i18next, { t } from "i18next";
+import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router-dom";
 
 const { Title, Paragraph } = Typography;
@@ -12,7 +12,8 @@ const NAVY = "#0A2540";
 
 export default function AllServicesGrid() {
   const navigate = useNavigate();
-  const lang = i18next.language || "en";
+  const { t, i18n } = useTranslation();
+  const lang = i18n.language || "en";
 
   const ALL_SERVICES = [
     {
@@ -43,6 +44,12 @@ export default function AllServicesGrid() {
         "https://tpshipping.com.vn/wp-content/uploads/2021/06/banner-customs-clearance-service-1-1920x600.jpg",
       link: `/${lang}/service/customs-clearance`,
     },
+    {
+      title: "services.storeOperations.title",
+      desc: "services.storeOperations.desc",
+      isOperationsCard: true,
+      link: `/${lang}/service/store-operations`,
+    },
   ];
 
   return (
@@ -72,7 +79,7 @@ export default function AllServicesGrid() {
 
       <Row gutter={[24, 32]}>
         {ALL_SERVICES.map((service, index) => (
-          <Col xs={24} sm={12} md={12} lg={6} key={index}>
+          <Col xs={24} sm={12} md={12} lg={8} key={index}>
             <motion.div
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
@@ -80,12 +87,14 @@ export default function AllServicesGrid() {
               whileHover={{ y: -8 }}
               style={{
                 position: "relative",
-                height: 380,
+                height: 360,
                 overflow: "hidden",
                 borderRadius: 12,
                 boxShadow: "0 6px 20px rgba(10,37,64,0.08)",
                 cursor: "pointer",
-                background: "#0A2540",
+                background: service.isOperationsCard
+                  ? "linear-gradient(145deg, #0A2540 0%, #0F3A66 55%, #1464C4 100%)"
+                  : "#0A2540",
                 border: "1.5px solid #E2E8F0",
                 transition: "border-color 0.3s ease, box-shadow 0.3s ease",
               }}
@@ -100,25 +109,79 @@ export default function AllServicesGrid() {
               }}
               onClick={() => navigate(service.link)}
             >
-              <img
-                src={service.image}
-                alt={t(service.title)}
-                style={{
-                  width: "100%",
-                  height: "100%",
-                  objectFit: "cover",
-                  opacity: 0.8,
-                  transition: "transform 0.6s ease, opacity 0.6s ease",
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.transform = "scale(1.08)";
-                  e.currentTarget.style.opacity = "0.95";
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.transform = "scale(1)";
-                  e.currentTarget.style.opacity = "0.8";
-                }}
-              />
+              {service.image ? (
+                <img
+                  src={service.image}
+                  alt={t(service.title)}
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "cover",
+                    opacity: 0.8,
+                    transition: "transform 0.6s ease, opacity 0.6s ease",
+                  }}
+                  onMouseEnter={(e) => {
+                    e.currentTarget.style.transform = "scale(1.08)";
+                    e.currentTarget.style.opacity = "0.95";
+                  }}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.transform = "scale(1)";
+                    e.currentTarget.style.opacity = "0.8";
+                  }}
+                />
+              ) : (
+                <div
+                  style={{
+                    position: "absolute",
+                    top: 24,
+                    left: 20,
+                    right: 20,
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: 10,
+                    zIndex: 1,
+                  }}
+                >
+                  <div
+                    style={{
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: 6,
+                      alignSelf: "flex-start",
+                      background: "rgba(56, 189, 248, 0.16)",
+                      border: "1px solid rgba(147, 197, 253, 0.35)",
+                      color: "#93C5FD",
+                      borderRadius: 9999,
+                      padding: "4px 12px",
+                      fontSize: 11,
+                      fontWeight: 700,
+                      letterSpacing: "0.06em",
+                      textTransform: "uppercase",
+                    }}
+                  >
+                    OMNICHANNEL • SAAS OPS
+                  </div>
+                  <div
+                    style={{
+                      background: "rgba(255,255,255,0.08)",
+                      border: "1px solid rgba(255,255,255,0.14)",
+                      borderRadius: 10,
+                      padding: "10px 12px",
+                      display: "grid",
+                      gridTemplateColumns: "1fr 1fr",
+                      gap: 8,
+                      color: "#E2E8F0",
+                      fontSize: 12,
+                      fontWeight: 600,
+                    }}
+                  >
+                    <span>• SEO & Setup</span>
+                    <span>• Sync &lt; 2s</span>
+                    <span>• ROAS Scale</span>
+                    <span>• 24/7 Care</span>
+                  </div>
+                </div>
+              )}
 
               <div
                 style={{

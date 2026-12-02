@@ -65,6 +65,10 @@
         "customsClearance": {
             "title": "CUSTOMS CLEARANCE",
             "desc": "We ensure our fleet is well maintained and equipped with modern vehicles to meet all transportation requirements efficiently and safely."
+        },
+        "storeOperations": {
+            "title": "STORE OPERATIONS",
+            "desc": "End-to-end omnichannel store operations: SEO store setup, real-time inventory & order sync, performance marketing, and 24/7 customer care."
         }
     },
     "servicePage": {
@@ -73,14 +77,15 @@
             "trucking": "Trucking Delivery",
             "customs": "Customs Clearance",
             "air": "Air Freight",
-            "sea": "Sea Freight"
+            "sea": "Sea Freight",
+            "operations": "Store Operations"
         },
         "breadcrumb": {
             "services": "Services"
         },
         "allServices": {
             "title": "All Services",
-            "desc": "We provide comprehensive logistics services to meet your business needs including sea freight, air freight, trucking delivery and customs clearance."
+            "desc": "We provide comprehensive logistics services to meet your business needs including sea freight, air freight, trucking delivery, customs clearance, and omnichannel store operations."
         },
         "trucking": {
             "title": "Trucking Delivery",
@@ -97,6 +102,45 @@
         "sea": {
             "title": "Sea Freight",
             "desc": "Our sea freight service provides an efficient and cost-effective logistics solution for international shipments. With an extensive network of global shipping partners, we are capable of handling a wide range of cargo with different scales and requirements. Our operations are carefully managed to ensure that goods are transported safely and according to schedule. We also support shipment tracking and documentation handling to help clients easily monitor and manage their cargo."
+        },
+        "operations": {
+            "title": "Store Operations",
+            "badge": "VietGlobal • Omnichannel Operations",
+            "workflowTitle": "End-to-End Store Operations Workflow",
+            "workflowSubtitle": "Synchronized execution from store launch and real-time order routing to fulfillment and 24/7 customer retention.",
+            "workflowSteps": [
+                {
+                    "step": "01",
+                    "title": "Store & SEO Setup",
+                    "desc": "Audit store structure, keyword SEO, A+ visuals, and marketplace compliance."
+                },
+                {
+                    "step": "02",
+                    "title": "Inventory & Order Sync",
+                    "desc": "Connect multi-channel APIs to VietGlobal hubs with real-time stock sync."
+                },
+                {
+                    "step": "03",
+                    "title": "Growth & Ads Scale",
+                    "desc": "Execute Mega Campaigns, optimize paid ROAS, and manage KOC/Affiliate channels."
+                },
+                {
+                    "step": "04",
+                    "title": "24/7 Care & Fulfillment",
+                    "desc": "Handle live customer inquiries, pick-pack-ship handover, and post-sale protection."
+                }
+            ],
+            "fulfillmentBridge": {
+                "eyebrow": "Connected Fulfillment Infrastructure",
+                "title": "Seamless Integration with Global POD, Dropshipping & Warehousing",
+                "desc": "Every store operated by VietGlobal connects directly to our cross-border fulfillment pipeline across Southeast Asia, the Middle East, Europe, and the US.",
+                "cta": "Explore Fulfillment Center",
+                "pillars": [
+                    "POD Fulfillment (Zero Inventory)",
+                    "Dropshipping Automation",
+                    "E-commerce Warehousing"
+                ]
+            }
         }
     },
     "viChi": {
@@ -607,7 +651,8 @@
             "trucking": "Truck Delivery",
             "customs": "Customs Clearance",
             "air": "Air Freight",
-            "sea": "Sea Freight"
+            "sea": "Sea Freight",
+            "operations": "Store Operations"
         },
         "about": {
             "aboutUs": "Introduction",
@@ -695,6 +740,157 @@
                 "item3": "Consolidated shipping rates and verified last-mile handover",
                 "fitFor": "Best for: DTC brands & established e-commerce sellers"
             }
+        },
+        "omnichannelSection": {
+            "eyebrow": "End-to-End Store Operations Service",
+            "headline": "Omnichannel E-Commerce Operations Center",
+            "subtitle": "Free your team from manual daily operations. VietGlobal manages the full lifecycle: SEO-optimized store setup, real-time inventory sync, performance marketing campaigns, and 24/7 customer support.",
+            "tabs": {
+                "setup": "1. Setup & Store SEO",
+                "inventory": "2. Inventory & Order Sync",
+                "growth": "3. Marketing & Ads Scale",
+                "support": "4. 24/7 Care & After-Sales"
+            },
+            "modules": {
+                "setup": {
+                    "badge": "Standardized & Visual",
+                    "title": "Algorithm-Ready Storefront Setup & Optimization",
+                    "desc": "Launch and position high-converting stores on TikTok Shop (US/SEA), Amazon, Shopee, Lazada, Shopify, and Etsy. We craft visual assets, conduct keyword research, and optimize SEO titles/descriptions to rank products higher.",
+                    "highlights": [
+                        "A+ catalog upload and product listing optimization",
+                        "Storefront banners and high-CVR product thumbnails",
+                        "Multilingual SEO keyword research (Vietnamese, English, etc.)",
+                        "Account verification, Brand Registry & category unlocking"
+                    ],
+                    "mockup": {
+                        "header": "Standardized Storefront Manager",
+                        "scoreLabel": "Listing Optimization Score",
+                        "scoreVal": "98/100 (A+)",
+                        "channelsActive": "4 Channels Synced",
+                        "statusText": "Search & Recommendation Algorithm Ready",
+                        "recentItem": "Unisex Premium Heavyweight POD Tee",
+                        "recentCategory": "Apparel & Streetwear",
+                        "tagSeo": "SEO Score 99%",
+                        "tagMedia": "Rich 4K Visuals",
+                        "tagAlgorithm": "Algorithm Ready"
+                    }
+                },
+                "inventory": {
+                    "badge": "Real-Time Sync",
+                    "title": "Unified Inventory & Automated Order Routing",
+                    "desc": "Connect one central warehouse to every online storefront. Whenever an order arrives on any marketplace, stock deducts instantaneously (< 2s), dispatches to the nearest hub, and pushes tracking back automatically.",
+                    "highlights": [
+                        "Real-time multi-channel inventory sync to prevent overselling",
+                        "Smart order batching and routing to the nearest warehouse or factory",
+                        "Low-stock safety threshold alerts and replenishment forecasts",
+                        "Automated shipping label generation and tracking status push"
+                    ],
+                    "mockup": {
+                        "header": "Omnichannel Order Routing Engine",
+                        "warehouseLabel": "VietGlobal Central Hub",
+                        "syncLatency": "Sync Speed: 1.2s",
+                        "channels": [
+                            {
+                                "name": "TikTok Shop US",
+                                "orders": "142 new orders",
+                                "status": "Syncing..."
+                            },
+                            {
+                                "name": "Amazon FBM",
+                                "orders": "86 new orders",
+                                "status": "Picking"
+                            },
+                            {
+                                "name": "Shopee Mall",
+                                "orders": "210 new orders",
+                                "status": "AWB Issued"
+                            },
+                            {
+                                "name": "Shopify Store",
+                                "orders": "65 new orders",
+                                "status": "Packed & Ready"
+                            }
+                        ],
+                        "totalDispatched": "503 orders / today"
+                    }
+                },
+                "growth": {
+                    "badge": "Scale Revenue",
+                    "title": "Marketing, Mega Campaigns & Paid Ads Optimization",
+                    "desc": "Dedicated specialists plan Mega Sale campaigns (9.9, Black Friday, Lunar New Year), optimize ad spend (ROAS) across TikTok Ads, Amazon PPC, and Shopee Ads, and coordinate KOC/Affiliate networks.",
+                    "highlights": [
+                        "Mega Sale & Flash Sale campaign planning and execution",
+                        "Paid Ads optimization targeting 4.5x - 6.0x ROAS",
+                        "KOC/KOL Affiliate livestream coordination to drive volume",
+                        "Voucher, bundle pricing, and loyalty retention optimization"
+                    ],
+                    "mockup": {
+                        "header": "Marketing Campaign Performance Report",
+                        "roasMetric": "4.8x ROAS",
+                        "revenueMetric": "+328% Revenue",
+                        "activeCampaign": "Cross-Border Mega Sale Campaign",
+                        "channelsStats": [
+                            {
+                                "name": "TikTok Shop Ads",
+                                "spend": "$1,200",
+                                "revenue": "$6,100",
+                                "roas": "5.08x"
+                            },
+                            {
+                                "name": "Amazon PPC",
+                                "spend": "$2,400",
+                                "revenue": "$11,280",
+                                "roas": "4.70x"
+                            },
+                            {
+                                "name": "Shopee Ads",
+                                "spend": "₫15.5M",
+                                "revenue": "₫76.2M",
+                                "roas": "4.91x"
+                            }
+                        ]
+                    }
+                },
+                "support": {
+                    "badge": "24/7 Response",
+                    "title": "24/7 Customer Care & Professional Dispute Resolution",
+                    "desc": "Our 24/7 omnichannel support desk responds in under 5 minutes, converts pre-sale inquiries, and handles refunds or claims smoothly to protect your 4.9★ store rating and Preferred Seller badge.",
+                    "highlights": [
+                        "24/7 omnichannel live chat with < 3–5 min average response",
+                        "Consultative up-sell / cross-sell to increase AOV",
+                        "Structured return, refund, and dispute handling",
+                        "Post-delivery follow-up to earn 5-star reviews and protect store health"
+                    ],
+                    "mockup": {
+                        "header": "Live Omnichannel Support Desk",
+                        "responseTime": "Response Speed: 1m 15s",
+                        "satisfaction": "CSAT Score: 99.4%",
+                        "sampleChat": {
+                            "user": "Hi! When will my package to California arrive?",
+                            "agent": "Hello from VietGlobal! Your parcel is moving via USPS Priority Express from our Los Angeles Hub and is scheduled for doorstep delivery tomorrow afternoon! 📦✨",
+                            "status": "Resolved • 5★ Rated"
+                        },
+                        "badgesList": [
+                            "< 5m Response",
+                            "Preferred Seller",
+                            "4.9★ Rating",
+                            "Account Protected"
+                        ]
+                    }
+                }
+            },
+            "metrics": {
+                "stat1Val": "3.5x",
+                "stat1Lbl": "Sales Growth Potential",
+                "stat2Val": "< 2s",
+                "stat2Lbl": "Inventory Sync Speed",
+                "stat3Val": "< 5 mins",
+                "stat3Lbl": "24/7 Chat Response",
+                "stat4Val": "0%",
+                "stat4Lbl": "Overselling Risk"
+            },
+            "cta": "Request Store Operations Consultation",
+            "exploreBtn": "Talk to Operations Team"
         },
         "laneConsole": {
             "eyebrow": "Direct Shipping Network & Market Advantages",
@@ -844,5 +1040,48 @@
             "primary": "Request a Quote",
             "secondary": "Talk to an Expert"
         }
+    },
+    "homeFulfillment": {
+        "eyebrow": "Global Fulfillment & Store Operations",
+        "headline": "Fulfill, Operate & Ship Globally From One Platform",
+        "subtitle": "On-demand POD production, automated dropshipping, and omnichannel store operations — connecting Southeast Asia directly to the US, Europe, and the Middle East.",
+        "solutions": [
+            {
+                "key": "pod",
+                "tag": "Zero Inventory",
+                "title": "POD Fulfillment",
+                "desc": "Print, pack with your own brand, and dispatch within 24–48h."
+            },
+            {
+                "key": "dropship",
+                "tag": "Auto-Sync API",
+                "title": "Dropshipping & Warehousing",
+                "desc": "Sourcing, strict QC, pick & pack, and direct air/express routing."
+            },
+            {
+                "key": "ops",
+                "tag": "End-to-End",
+                "title": "Omnichannel Store Operations",
+                "desc": "SEO store setup, real-time stock sync (< 2s), ads ROAS, and 24/7 care."
+            }
+        ],
+        "primaryCta": "Explore Fulfillment",
+        "secondaryCta": "Store Operations",
+        "consoleTitle": "Live Network • SEA ➔ GCC ➔ EU ➔ US",
+        "consoleBadge": "99.4% On-Time SLA",
+        "pipelineTitle": "6-Step Fulfillment Flow",
+        "pipelineSteps": [
+            "Order Sync",
+            "Produce / Pick",
+            "Brand Pack",
+            "Fulfill",
+            "Direct Fly",
+            "Deliver"
+        ],
+        "stats": [
+            { "val": "24–48h", "lbl": "Dispatch SLA" },
+            { "val": "5–8 Days", "lbl": "Global Air Line" },
+            { "val": "100+", "lbl": "Markets Served" }
+        ]
     }
 }

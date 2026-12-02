@@ -12,6 +12,7 @@ import {
 } from "@ant-design/icons";
 import { useNavigate } from "react-router-dom";
 import i18next, { t } from "i18next";
+import HomeFulfillmentSection from "../../components/Home/HomeFulfillmentSection";
 
 const { Title, Paragraph, Text } = Typography;
 
@@ -508,6 +509,9 @@ export default function ShippingHome() {
           ))}
         </Row>
       </div>
+
+      {/* Global Fulfillment & Operations Showcase */}
+      <HomeFulfillmentSection />
 
       {/* Partners Section */}
       <div

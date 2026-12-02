@@ -1,12 +1,13 @@
-import { useState, useEffect } from "react";
+import { useEffect } from "react";
 import { Row, Col } from "antd";
 import PageHeader from "../../components/ServiceDetail/PageHeader";
 import PageBreadcrumb from "../../components/ServiceDetail/PageBreadcrumb";
 import ServiceSidebar from "../../components/ServiceDetail/ServiceSidebar";
 import ServiceContent from "../../components/ServiceDetail/ServiceContent";
+import OperationsServiceView from "../../components/ServiceDetail/OperationsServiceView";
 import { useParams } from "react-router-dom";
 import AllServicesGrid from "../../components/ServiceDetail/AllServicesGrid";
-import { t } from "i18next";
+import { useTranslation } from "react-i18next";
 
 // const SIDEBAR_ITEMS = [
 //   { key: "all-services", label: "Tất cả dịch vụ" },
@@ -52,10 +53,15 @@ const SERVICE_DATA = [
     image:
       "https://tpshipping.com.vn/wp-content/uploads/2021/06/banner-1920x600.jpg",
   },
+  {
+    slug: "store-operations",
+    title: "servicePage.operations.title",
+  },
 ];
 
 export default function ServiceDetailPage() {
   const { slug } = useParams();
+  const { t } = useTranslation();
 
   const BREADCRUMB_BASE = [
     { label: "VietGlobal", href: "/" },
@@ -67,6 +73,7 @@ export default function ServiceDetailPage() {
     { key: "customs-clearance", label: t("servicePage.sidebar.customs") },
     { key: "air-freight", label: t("servicePage.sidebar.air") },
     { key: "sea-freight", label: t("servicePage.sidebar.sea") },
+    { key: "store-operations", label: t("servicePage.sidebar.operations") },
   ];
 
   const current = SERVICE_DATA.find((s) => s.slug === slug) || SERVICE_DATA[0];
@@ -92,7 +99,14 @@ export default function ServiceDetailPage() {
         background: "#fff",
       }}
     >
-      <PageHeader title={t(current.title)} />
+      <PageHeader
+        title={t(current.title)}
+        badge={
+          slug === "store-operations"
+            ? t("servicePage.operations.badge")
+            : undefined
+        }
+      />
 
       <PageBreadcrumb items={breadcrumbs} />
 
@@ -105,6 +119,8 @@ export default function ServiceDetailPage() {
           <Col xs={24} md={16} lg={17}>
             {slug === "all-services" ? (
               <AllServicesGrid />
+            ) : slug === "store-operations" ? (
+              <OperationsServiceView />
             ) : (
               <ServiceContent
                 description={

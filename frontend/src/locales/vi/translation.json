@@ -64,6 +64,10 @@
         "customsClearance": {
             "title": "THÔNG QUAN HẢI QUAN",
             "desc": "Chúng tôi đảm bảo đội xe luôn được bảo dưỡng tốt và sử dụng các phương tiện hiện đại nhất để đáp ứng mọi yêu cầu vận chuyển một cách hiệu quả và an toàn."
+        },
+        "storeOperations": {
+            "title": "DỊCH VỤ VẬN HÀNH",
+            "desc": "Giải pháp vận hành gian hàng đa kênh trọn gói: thiết lập & tối ưu SEO shop, đồng bộ tồn kho thời gian thực, tối ưu quảng cáo và CSKH 24/7."
         }
     },
     "servicePage": {
@@ -72,14 +76,15 @@
             "trucking": "Vận chuyển bằng xe tải",
             "customs": "Thông quan hải quan",
             "air": "Vận chuyển đường hàng không",
-            "sea": "Vận chuyển đường biển"
+            "sea": "Vận chuyển đường biển",
+            "operations": "Dịch vụ vận hành"
         },
         "breadcrumb": {
             "services": "Dịch vụ"
         },
         "allServices": {
             "title": "Tất cả dịch vụ",
-            "desc": "Chúng tôi cung cấp đầy đủ các dịch vụ logistics nhằm đáp ứng nhu cầu kinh doanh của bạn. Từ vận chuyển đường biển, vận chuyển đường hàng không đến vận chuyển bằng xe tải và dịch vụ thông quan hải quan..."
+            "desc": "Chúng tôi cung cấp đầy đủ các dịch vụ logistics và vận hành nhằm đáp ứng nhu cầu kinh doanh của bạn: vận chuyển đường biển, hàng không, xe tải, thông quan hải quan và vận hành gian hàng đa kênh."
         },
         "trucking": {
             "title": "Vận chuyển bằng xe tải",
@@ -96,6 +101,45 @@
         "sea": {
             "title": "Vận chuyển đường biển",
             "desc": "Dịch vụ vận chuyển đường biển của chúng tôi cung cấp giải pháp logistics hiệu quả và tiết kiệm chi phí cho các lô hàng quốc tế. Với mạng lưới đối tác vận tải rộng khắp, chúng tôi có thể xử lý nhiều loại hàng hóa với quy mô khác nhau. Quy trình vận hành được kiểm soát chặt chẽ nhằm đảm bảo hàng hóa luôn được vận chuyển an toàn và đúng lịch trình. Chúng tôi cũng hỗ trợ theo dõi hành trình và xử lý chứng từ để khách hàng dễ dàng quản lý lô hàng."
+        },
+        "operations": {
+            "title": "Dịch vụ vận hành",
+            "badge": "VietGlobal • Vận Hành Đa Kênh",
+            "workflowTitle": "Quy Trình Vận Hành Gian Hàng Khép Kín",
+            "workflowSubtitle": "Điều phối đồng bộ từ thiết lập shop chuẩn SEO, đồng bộ tồn kho thời gian thực đến vận hành đơn và CSKH 24/7.",
+            "workflowSteps": [
+                {
+                    "step": "01",
+                    "title": "Setup & Tối Ưu SEO",
+                    "desc": "Chuẩn hóa gian hàng, từ khóa SEO, hình ảnh A+ và cấu trúc ngành hàng trên sàn."
+                },
+                {
+                    "step": "02",
+                    "title": "Đồng Bộ Kho & Đơn",
+                    "desc": "Kết nối API đa sàn với tổng kho VietGlobal, tự động trừ kho tức thì theo thời gian thực."
+                },
+                {
+                    "step": "03",
+                    "title": "Tăng Trưởng & Ads",
+                    "desc": "Triển khai Mega Campaign, tối ưu ROAS quảng cáo và kết nối mạng lưới KOC/Affiliate."
+                },
+                {
+                    "step": "04",
+                    "title": "CSKH 24/7 & Fulfillment",
+                    "desc": "Trực chat đa kênh, điều phối đóng gói xuất xưởng và bảo vệ uy tín gian hàng."
+                }
+            ],
+            "fulfillmentBridge": {
+                "eyebrow": "Kết Nối Hạ Tầng Fulfillment",
+                "title": "Đồng Bộ Trực Tiếp Với Hệ Thống POD, Dropshipping & Kho Vận Toàn Cầu",
+                "desc": "Mọi gian hàng do VietGlobal vận hành đều kết nối liền mạch tới dây chuyền fulfillment xuyên biên giới tại Đông Nam Á, Trung Đông, Châu Âu và Hoa Kỳ.",
+                "cta": "Khám phá Trung tâm Fulfillment",
+                "pillars": [
+                    "POD Fulfillment (Không ôm hàng)",
+                    "Dropshipping Tự động hóa",
+                    "Kho vận & Pick-Pack TMĐT"
+                ]
+            }
         }
     },
     "viChi": {
@@ -606,7 +650,8 @@
             "trucking": "Vận chuyển bằng xe tải",
             "customs": "Thông quan hải quan",
             "air": "Vận chuyển đường hàng không",
-            "sea": "Vận chuyển đường biển"
+            "sea": "Vận chuyển đường biển",
+            "operations": "Dịch vụ vận hành"
         },
         "about": {
             "aboutUs": "Giới thiệu",
@@ -994,5 +1039,48 @@
             "primary": "Nhận báo giá chi tiết",
             "secondary": "Trao đổi cùng chuyên gia"
         }
+    },
+    "homeFulfillment": {
+        "eyebrow": "Fulfillment & Vận Hành Toàn Cầu",
+        "headline": "Xử Lý Đơn Hàng, Vận Hành & Giao Vận Xuyên Biên Giới",
+        "subtitle": "Sản xuất POD theo yêu cầu, dropshipping tự động và vận hành gian hàng đa kênh — kết nối trực tiếp từ Đông Nam Á đến Hoa Kỳ, Châu Âu và Trung Đông.",
+        "solutions": [
+            {
+                "key": "pod",
+                "tag": "Không ôm hàng",
+                "title": "POD Fulfillment",
+                "desc": "In ấn, đóng gói thương hiệu riêng và xuất xưởng nhanh 24–48h."
+            },
+            {
+                "key": "dropship",
+                "tag": "Đồng bộ API",
+                "title": "Dropshipping & Kho Vận",
+                "desc": "Tìm nguồn, kiểm định QC, Pick & Pack và bay thẳng quốc tế."
+            },
+            {
+                "key": "ops",
+                "tag": "Trọn gói A-Z",
+                "title": "Vận Hành Gian Hàng Đa Kênh",
+                "desc": "Setup SEO shop, đồng bộ kho < 2s, tối ưu Ads ROAS và CSKH 24/7."
+            }
+        ],
+        "primaryCta": "Khám phá Fulfillment",
+        "secondaryCta": "Dịch vụ Vận hành",
+        "consoleTitle": "Mạng lưới Trực tiếp • ĐNA ➔ GCC ➔ EU ➔ Mỹ",
+        "consoleBadge": "99.4% Đúng hạn",
+        "pipelineTitle": "Quy trình 6 bước khép kín",
+        "pipelineSteps": [
+            "Nhận đơn",
+            "Sản xuất / Lấy hàng",
+            "Đóng gói",
+            "Hoàn tất đơn",
+            "Bay thẳng",
+            "Giao tận tay"
+        ],
+        "stats": [
+            { "val": "24–48h", "lbl": "Xử lý xuất kho" },
+            { "val": "5–8 Ngày", "lbl": "Bay thẳng quốc tế" },
+            { "val": "100+", "lbl": "Thị trường phủ sóng" }
+        ]
     }
 }

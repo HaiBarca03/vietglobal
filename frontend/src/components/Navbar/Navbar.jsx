@@ -142,6 +142,7 @@ const Navbar = () => {
     { slug: "customs-clearance", label: "footer.services.customs" },
     { slug: "air-freight", label: "footer.services.air" },
     { slug: "sea-freight", label: "footer.services.sea" },
+    { slug: "store-operations", label: "footer.services.operations" },
   ];
 
   const aboutUsLinks = [

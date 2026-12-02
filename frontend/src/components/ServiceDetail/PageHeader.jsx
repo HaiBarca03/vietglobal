@@ -3,7 +3,10 @@ import { motion } from "framer-motion";
 
 const { Title } = Typography;
 
-export default function PageHeader({ title }) {
+export default function PageHeader({
+  title,
+  badge = "VIETGLOBAL • DỊCH VỤ VẬN TẢI",
+}) {
   return (
     <div
       style={{
@@ -51,7 +54,7 @@ export default function PageHeader({ title }) {
             marginBottom: 12,
           }}
         >
-          <span>VIETGLOBAL • DỊCH VỤ VẬN TẢI</span>
+          <span>{badge}</span>
         </div>
 
         <Title
