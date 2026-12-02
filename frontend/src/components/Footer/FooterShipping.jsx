@@ -97,7 +97,7 @@ const FooterShipping = () => {
                                 <Space>
                                     <WhatsAppOutlined style={{ color: '#25D366' }} />
                                     <a href="https://wa.me/84763205365" target="_blank" rel="noopener noreferrer" style={{ color: '#d0e8ff', textDecoration: 'none' }}>
-                                        (+84) 0763205365
+                                        (+84) 0346779622
                                     </a>
                                 </Space>
                             </div>

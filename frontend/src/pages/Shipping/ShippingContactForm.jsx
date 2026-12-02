@@ -520,7 +520,7 @@ export default function ContactForm() {
                                     <div className="info-value">
                                         {contactUsDetails.phone2?.[t('lang') || 'vi'] || t('contactInfo.phone2')}
                                     </div>
-                                    <div className="info-value">WhatsApp: (+84) 0763205365</div>
+                                    <div className="info-value">WhatsApp: (+84) 0346779622</div>
                                     <div className="info-note">Zalo · WhatsApp</div>
                                 </div>
                             </div>

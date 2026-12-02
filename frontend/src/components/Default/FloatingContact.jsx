@@ -19,7 +19,7 @@ const FloatingContact = () => {
         </a>
 
         <a
-          href="https://wa.me/0763205365"
+          href="https://wa.me/0346779622"
           target="_blank"
           rel="noreferrer"
           className="floating-icon floating-main"
